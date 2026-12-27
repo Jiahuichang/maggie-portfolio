@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8" />
-  <script src="/language.js?v=4"></script>
+  <script src="/language.js?v=5"></script>
   <title>
     About Maggie Chang
   </title>
@@ -28,7 +28,7 @@
     .about-page p { padding: 0; }
     .about-story-header { padding: var(--hero-top) 0 28px; border-bottom: 3px solid #171717; }
     .about-page h1 { max-width: 1020px; margin: 0 0 22px; font-size: var(--hero-title-size); line-height: 1.12; letter-spacing: var(--hero-title-spacing); }
-    html:lang(zh-TW) .about-page h1 { text-wrap: balance; line-height: 1.25; letter-spacing: normal; }
+    html:lang(zh-TW) .about-page h1 { white-space: pre-line; text-wrap: wrap; font-size: min(var(--hero-title-size), 9vw); line-height: 1.25; letter-spacing: normal; }
     .about-deck { max-width: 850px; margin: 0 0 28px; color: #383838; font-size: clamp(19px, 2.1vw, 26px); line-height: 1.48; }
     .about-byline { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; color: #666; font-size: 13px; }
     .about-byline strong { color: #171717; }
