@@ -14,6 +14,13 @@
     catch { /* The current page still works without storage. */ }
   };
 
+  // Storefront country is independent of the visitor's language preference.
+  const regionKey = 'portfolio.country';
+  const validCountry = code => typeof code === 'string' && /^[A-Z]{2}$/.test(code);
+  let region;
+  try { region = sessionStorage.getItem(regionKey); } catch {}
+  if (!validCountry(region)) region = null;
+
   async function locate() {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 2500);
@@ -23,7 +30,9 @@
       });
       if (response.ok) {
         const { country } = await response.json();
-        if (/^[A-Z]{2}$/.test(country)) {
+        if (validCountry(country)) {
+          try { sessionStorage.setItem(regionKey, country); } catch {}
+          region = country;
           const language = country === 'TW' ? zh : 'en';
           save(detected, language);
           return language;
@@ -124,6 +133,24 @@
     }
   }
   const ready = prepare();
+  document.addEventListener('DOMContentLoaded', async () => {
+    const links = document.querySelector('[data-store-links]');
+    if (!links) return;
+    // Reuse the initial lookup, even if storage is unavailable.
+    if (!initial) await ready;
+    else if (!region) await locate();
+    if (!region) return;
+    for (const link of links.querySelectorAll('a')) {
+      const url = new URL(link.href);
+      if (url.hostname === 'apps.apple.com') {
+        url.pathname = '/' + region.toLowerCase() + url.pathname;
+      } else if (url.hostname === 'play.google.com') {
+        url.searchParams.set('gl', region);
+      }
+      link.href = url.href;
+    }
+  }, { once: true });
+
   document.addEventListener('DOMContentLoaded', async () => {
     await ready;
     const switcher = document.createElement('div');
