@@ -5,15 +5,15 @@ const success = document.querySelector('#contact-success');
 let sending = false;
 let validationAttempted = false;
 const fields = [...form.querySelectorAll('[required]')];
-const emptyMessages = new Map(fields.map(field => [field, document.querySelector(`#${field.id}-error`).textContent]));
+const emptyMessages = new Map(fields.map(field => [field, document.querySelector(`#${field.id}-error`).firstChild]));
 // Enable custom validation only after the controller is available.
 form.noValidate = true;
 const validateField = field => {
   const error = document.querySelector(`#${field.id}-error`);
   const empty = !field.value.trim();
   const invalid = empty || !field.validity.valid;
-  error.textContent = empty ? emptyMessages.get(field)
-    : field.validity.typeMismatch ? 'Please enter a valid email address.'
+  if (empty) error.replaceChildren(emptyMessages.get(field));
+  else error.textContent = field.validity.typeMismatch ? 'Please enter a valid email address.'
     : field.validationMessage;
   error.hidden = !invalid;
   if (invalid) field.setAttribute('aria-invalid', 'true');
