@@ -2,15 +2,15 @@
 <html class="w-mod-js wf-active" lang="en">
  <head>
   <meta charset="utf-8"/>
-  <script src="/language.js?v=6"></script>
+  <script src="/language.js?v=7"></script>
   <title>
    Hyena Flex | Product Strategy &amp; Launch — Maggie Chang
   </title>
-  <meta content="How Maggie preserved the ride-to-tree loop under severe resource constraints and used rider feedback and behavior to guide Flex iterations." name="description"/>
+  <meta content="How Maggie defined a focused first release of Hyena Flex, kept the full path from ride to tree, and used rider behavior to guide what came next." name="description"/>
   <meta content="Hyena Flex | Product Strategy &amp; Launch — Maggie Chang" property="og:title"/>
-  <meta content="How Maggie preserved the ride-to-tree loop under severe resource constraints and used rider feedback and behavior to guide Flex iterations." property="og:description"/>
+  <meta content="How Maggie defined a focused first release of Hyena Flex, kept the full path from ride to tree, and used rider behavior to guide what came next." property="og:description"/>
   <meta content="Hyena Flex | Product Strategy &amp; Launch — Maggie Chang" name="twitter:title"/>
-  <meta content="How Maggie preserved the ride-to-tree loop under severe resource constraints and used rider feedback and behavior to guide Flex iterations." name="twitter:description"/>
+  <meta content="How Maggie defined a focused first release of Hyena Flex, kept the full path from ride to tree, and used rider behavior to guide what came next." name="twitter:description"/>
   <meta content="website" property="og:type"/>
   <meta content="summary_large_image" name="twitter:card"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -83,7 +83,7 @@
      </div>
     </div>
     <p class="case-deck">
-     I protected Flex’s core loop—ride, earn EcoGem, plant trees—while repeatedly reducing MVP scope as the team became smaller.
+     I defined the smallest first release that still let riders go from a ride, to earning EcoGem, to planting a tree. Then I led it to launch and kept improving it from rider behavior.
     </p>
     <div class="case-hero-bottom">
      <span class="case-status">
@@ -118,8 +118,15 @@
       Flex helps riders record their rides, revisit their journeys, and see their progress. It brings ride tracking, challenges, rewards, and community into one experience.
      </p>
      <p>
-      The hardest MVP decision was whether to ship riding functionality alone or preserve the experience that connected riding to EcoGem and tree planting. I advocated keeping the minimum experience needed to complete that loop, then reduced the surrounding scope as delivery capacity fell.
+      The hardest MVP decision was whether to ship ride tracking alone or keep the link between riding, EcoGem, and tree planting. I argued for keeping that link, because it is what sets Flex apart from a ride tracker, and simplified everything around it.
      </p>
+     <div class="case-three">
+      <article><span class="case-number">DECISION</span><h3>Keep the full loop</h3><p>Ride, earn EcoGem, plant trees. Everything else was kept simple.</p></article>
+      <article><span class="case-number">SHIPPED</span><h3>Live on iOS and Android</h3><p>Launched on iOS on September 10, 2026, followed by Android.</p></article>
+      <article><span class="case-number">LEARNED</span><h3>Three areas improved</h3><p>Privacy controls, starting and ending a ride, and the pre-ride bike check.</p></article>
+     </div>
+     <p style="margin-top:40px"><strong>Early results:</strong> 71% of riders came back for another ride within 28 days, and 25% planted a tree within 30 days of a saved ride.</p>
+     <p class="case-note">Source: Amplitude, September 10 to December 27, 2026, excluding users in Taiwan. Only riders whose follow-up window has ended are counted. These are early results from a small user base.</p>
      <dl class="case-facts">
       <div>
        <dt>
@@ -229,29 +236,28 @@
      03 / CHALLENGE &amp; STRATEGY
     </div>
     <div class="case-content">
-     <h2>A smaller team.<br/>A sharper definition of the MVP.</h2>
+     <h2>What does the first release<br/>really need?</h2>
      <div class="case-three">
-      <article><span class="case-number">01</span><h3>Two definitions of “minimum”</h3><p>Leadership favored an MVP focused on riding functionality. I advocated including a small set of experience elements so riders could complete Flex’s intended loop: ride, earn EcoGem, and plant trees.</p></article>
-      <article><span class="case-number">02</span><h3>Capacity kept shrinking</h3><p>Departures across engineering and QA repeatedly reduced delivery capacity. The remaining team was me as PO, a designer, an iOS engineer, and our manager stepping in to support backend development.</p></article>
-      <article><span class="case-number">03</span><h3>Scope needed another cut</h3><p>I revisited the MVP repeatedly, reducing gamification and social scope while preserving the essential riding experience and its connection to EcoGem and planting.</p></article>
+      <article><span class="case-number">01</span><h3>Two definitions of “minimum”</h3><p>One option was to launch with riding features only. I made the case for a few more steps, so riders could complete the full loop: ride, earn EcoGem, and plant trees.</p></article>
+      <article><span class="case-number">02</span><h3>A small team, a fixed core</h3><p>Capacity changed during the project, and a small core team across product, design, iOS, and backend took the MVP to launch. Every feature had to earn its place.</p></article>
+      <article><span class="case-number">03</span><h3>Cut depth, not the loop</h3><p>I reviewed the scope several times. Gamification and social features became simpler, while riding, EcoGem, and planting stayed connected.</p></article>
      </div>
      <blockquote>What is the smallest experience that still lets a rider complete the ride-to-tree loop?</blockquote>
      <h3 id="strategy">Protect the loop when reducing scope.</h3>
-     <p>Riding functionality was essential, but it would not carry the full product proposition on its own. My rationale for retaining a few experience elements was to keep the connection between the ride, its reward, and the action that reward enabled.</p>
+     <p>Ride tracking was essential, but on its own it could not show what makes Flex different. I kept the steps that connect a ride to a reward, and that reward to an action.</p>
      <ol class="ride-loop flex-core-loop">
       <li><span>01</span><h3>Ride</h3><p>Record the activity.</p></li>
       <li><span>02</span><h3>Earn EcoGem</h3><p>Receive value from the ride.</p></li>
       <li><span>03</span><h3>Plant trees</h3><p>Use EcoGem to participate in a planting campaign.</p></li>
      </ol>
-     <p class="case-note">The intended product loop; its presence does not establish repeat engagement or retention.</p>
      <h3 id="prioritization">Keep the essential path. Reduce the surrounding depth.</h3>
      <div class="scope-grid">
       <article class="scope-now"><p class="case-eyebrow">PROTECTED IN THE MVP</p><h3>The ride-to-tree experience</h3><ul><li>Essential riding functionality</li><li>EcoGem earning and access to tree planting</li><li>Basic posting, likes, and comments</li><li>Notifications limited to the minimum implementation</li></ul></article>
       <article class="scope-later"><p class="case-eyebrow">CUT BACK DURING SCOPING</p><h3>Broader engagement features</h3><ul><li>The fuller achievement experience</li><li>Additional gamification feedback</li><li>Richer social interactions beyond the basic feed</li><li>More elaborate notification experiences</li></ul></article>
      </div>
      <p class="case-note">This summarizes the MVP trade-off, rather than a complete launch feature inventory.</p>
-     <div class="decision-row"><span>01</span><div><h3>The value I protected</h3><p>Riders could connect a recorded activity with EcoGem and a planting opportunity. This kept the intended product experience intact as the implementation became smaller.</p></div></div>
-     <div class="decision-row"><span>02</span><div><h3>The trade-off I accepted</h3><p>The first version would have less depth in achievements, feedback, and social engagement. I accepted that narrower experience to focus the remaining team’s effort on the essential path.</p></div></div>
+     <div class="decision-row"><span>01</span><div><h3>The value I protected</h3><p>A recorded ride earns EcoGem, and EcoGem opens the way to planting. Riders can experience the full idea from the first release.</p></div></div>
+     <div class="decision-row"><span>02</span><div><h3>The trade-off I accepted</h3><p>The first version has less depth in achievements, feedback, and social features. I accepted that so the team could focus on getting the core path right.</p></div></div>
     </div>
    </section>
 
@@ -274,7 +280,7 @@
         Translate the release boundary into buildable requirements
        </h3>
        <p>
-        I translated the ride-first strategy into PRDs, user flows, and feature specifications. These made the agreed scope concrete enough for product and engineering to review and implement together.
+        I turned the agreed scope into PRDs, user flows, and feature specifications, so product and engineering could review and build from the same reference.
        </p>
       </div>
      </div>
@@ -287,7 +293,7 @@
         Rebuild the roadmap around actual capacity
        </h3>
        <p>
-        I re-scoped milestones and dependencies as resources decreased, then aligned release planning, QA preparation, and test checklists with the revised scope. The roadmap and test preparation carried the same product decisions into delivery.
+        Whenever scope changed, I updated milestones and dependencies, then brought the release plan, QA preparation, and test checklists in line. Product decisions carried through from roadmap to testing.
        </p>
       </div>
      </div>
@@ -300,7 +306,7 @@
         Measure the journey beyond sign-up
        </h3>
        <p>
-        I defined events and tracking plans around starting and completing rides. This gave post-launch review a concrete question: were people reaching the core ride experience after signing up? The tracking plan established a basis for investigation; it did not by itself demonstrate improved activation or retention.
+        I defined events and tracking plans around starting and completing rides. This gave post-launch review a concrete question: do people reach the core ride experience after signing up?
        </p>
       </div>
      </div>
@@ -323,13 +329,15 @@
       <p><strong>Evidence:</strong> Surveys of active closed-beta users, considered alongside their behavior and data, showed caution toward a sports community and public sharing. Users wanted to focus on their own riding data and protect their privacy.</p>
       <p><strong>Response:</strong> We added route start/end trimming and clearer privacy explanations. In-app campaigns also encouraged riders to upload activities with photos, while sharing remained a user choice.</p>
       <p><strong>Product judgment:</strong> A richer feed needed to account for riders’ willingness to share and the information they wanted to protect.</p>
+      <p><strong>After launch:</strong> About one third of rides since launch were saved as private, so sharing is not a given and the choice is being used.</p>
      </div></div>
      <div class="decision-row"><span>02</span><div>
       <h3>Make the path into and out of a ride easier to understand</h3>
       <p><strong>Evidence:</strong> Ride conversion was below expectations. Riders coming from HRA were accustomed to connecting the bike and riding to accumulate data, then disconnecting to stop recording.</p>
       <p><strong>Response:</strong> We moved optional bike pairing into onboarding, added a home-screen start-activity button and a summary showing not-started, active, or paused status, and introduced TipKit guidance when users first reached the home screen.</p>
       <p>Auto Finish supported riders accustomed to ending a ride by disconnecting. Push and email reminders were also added to encourage inactive users to return.</p>
-      <p><strong>Intent:</strong> Improve pairing, ride participation, and return usage. These changes are presented as responses to the observed problem; a measured conversion lift is not yet reported in this case.</p>
+      <p><strong>Intent:</strong> Help more riders pair their bike, start a ride, and come back for the next one.</p>
+      <p><strong>Result so far:</strong> From November to December, 42% of rides started from the new home-screen button. The button is being used, but I have not yet seen more new riders start their first ride because of it. That is the problem I want to solve next.</p>
      </div></div>
      <div class="decision-row"><span>03</span><div>
       <h3>Carry a familiar pre-ride task into Flex</h3>
@@ -343,12 +351,12 @@
     <div class="case-label">06 / OUTCOME &amp; NEXT STEPS</div>
     <div class="case-content">
      <h2>A delivered MVP.<br/>A loop to keep improving.</h2>
-     <p id="impact">Flex launched on iOS on September 10, 2026, and is now also available on Android. I helped preserve its ride-to-tree proposition through repeated scope reductions, coordinated delivery with a much smaller team, and used feedback and behavior to guide subsequent product changes.</p>
+     <p id="impact">Flex launched on iOS on September 10, 2026, and is now also available on Android. The first release kept the full path from ride to tree, and rider feedback and behavior have already shaped privacy controls, the ride flow, and the pre-ride bike check.</p>
      <h3>Currently in planning</h3>
      <div class="iteration-item"><span class="iteration-status">PLANNING</span><div><h3>Reduce friction between HRA and Flex</h3><p>Account integration is being planned to support the transition between the two products.</p></div></div>
      <div class="iteration-item"><span class="iteration-status">PLANNING</span><div><h3>Connect completed rides with planting opportunities</h3><p>Rework when and where campaigns appear, alongside Eco achievement feedback. One planned direction is a campaign card at the end of the post-ride flow when the rider has enough EcoGem to participate, with a direct path into planting.</p></div></div>
      <div class="iteration-item"><span class="iteration-status">PLANNING</span><div><h3>Encourage voluntary contributions to the feed</h3><p>Daily quests are being planned to encourage public activities or photo uploads, giving riders prompts to contribute while keeping the earlier privacy findings in view.</p></div></div>
-     <p class="case-note">These are planned directions, not shipped outcomes. Quantified improvements in ride conversion, migration, planting participation, and retention are not reported here.</p>
+     <p class="case-note">These items are still in planning. My next focus is the first ride: finding out why many new riders pair a bike but do not start riding within the first week.</p>
      <a class="case-back" href="/#Managements_Designs">← Back to selected work</a>
     </div>
    </section>
