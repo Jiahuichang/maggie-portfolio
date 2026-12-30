@@ -37,4 +37,4 @@ Contact 保留 email 連結，沒有依賴 Webflow 表單。原站的追蹤程�
 
 其他案例的敘述和數據依原公開頁保留，未重新稽核其商業成果。Flex 為依本次討論整理的作品集文案，正式公開前仍可由 Maggie 再確認保密性、功能範圍與措辭。
 
-網站檢查結果見 `design-qa.md` 與 `validation.json`。
+網站檢查結果見 `validation.json`。
