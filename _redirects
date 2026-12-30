@@ -1,5 +1,6 @@
 /flex /flex.html 200
-/hra /hra.html 200
+/e-bike /e-bike.html 200
+/hra /e-bike.html 301
 /dealer-ai-agent /dealer-ai-agent.html 200
 /claim-system /claim-system.html 200
 /tuning-tool /tuning-tool.html 200

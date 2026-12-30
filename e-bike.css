@@ -1,0 +1,13 @@
+.ebike .case-hero h1 {max-width:19ch;text-wrap:balance;}
+:lang(zh-TW) .ebike .case-hero h1 {max-width:14em;}
+.ebike .case-content h2 {text-wrap:balance;}
+.ebike .case-content>h3 {margin:36px 0 12px;line-height:1.4;}
+.ebike .case-hero {padding-bottom:48px;}
+.ebike .case-cover {margin-top:52px;}
+.ebike .case-section {scroll-margin-top:48px;}
+.ebike .case-content>.case-note {margin-top:28px;font-size:14px;line-height:1.6;color:#536458;}
+.ebike .eb-links {display:flex;gap:22px;justify-content:space-between;flex-wrap:wrap;margin-top:32px;}
+.ebike .eb-links a {color:#345b43;text-underline-offset:5px;font-weight:600;}
+.ebike .hra-outcome {margin-top:26px;}
+@media(max-width:767px){.ebike .case-hero-bottom{align-items:flex-start;gap:20px;}.ebike .case-hero h1{font-size:clamp(32px,8vw,48px);}.ebike .hra-results th,.ebike .hra-results td{padding:10px 6px;}.ebike .case-content h2{font-size:30px;}.ebike .hra-impact-grid{grid-template-columns:1fr;gap:14px;}}
+.ebike .eb-links a:last-child {margin-left:auto;text-align:right;}
