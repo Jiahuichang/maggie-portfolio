@@ -1,0 +1,63 @@
+/* Flex case study: short sections, app screens and plain comparisons. */
+.flex-case .case-deck + .case-deck { margin-top:18px; }
+.flex-case .case-hero .case-facts { grid-template-columns:repeat(4,minmax(0,1fr)); margin:40px 0 0; padding-top:24px; border-top:1px solid #dedfd9; }
+.flex-screen { margin:0; aspect-ratio:460/780; overflow:hidden; background:#efeee6; border-radius:16px; }
+.flex-screen img { display:block; width:100%; height:100%; object-fit:cover; object-position:bottom; }
+.flex-steps { list-style:none; padding:0!important; margin:40px 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
+.flex-steps li { padding:0; }
+.flex-steps h3 { margin:20px 0 8px; }
+.flex-steps p { margin:0; font-size:16px; line-height:1.65; color:#555c54; }
+.case-content>.flex-again { margin:28px 0 0; max-width:none; padding:18px 24px; background:#edf3e9; font-weight:700; }
+.flex-again span { color:#406447; margin-right:8px; }
+.flex-compare h3 { margin-bottom:16px; }
+.flex-compare+p { margin-top:28px; }
+.flex-story { display:grid; grid-template-columns:minmax(0,1fr) 270px; gap:48px; align-items:center; border-top:1px solid #ddd; padding:36px 0; }
+.flex-story:last-child { padding-bottom:0; }
+.flex-story h3 { font-size:23px; margin-bottom:22px; }
+.flex-story dl { margin:0; }
+.flex-story dt { font-size:13px; font-weight:800; color:#276345; margin-bottom:4px; }
+.flex-story dd { margin:0 0 18px; font-size:16px; line-height:1.65; color:#555c54; }
+.flex-story dd:last-child { margin-bottom:0; }
+.flex-story figure { margin:0; }
+.flex-story figcaption { font-size:12px; line-height:1.5; color:#666; margin-top:10px; }
+.flex-route { display:block; width:100%; height:auto; border:1px solid #e3e5de; border-radius:16px; }
+.flex-route+.flex-route { margin-top:12px; }
+.flex-results { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin:8px 0 28px; }
+.flex-results div { border-top:2px solid #344b3d; padding-top:18px; }
+.flex-results strong { display:block; font-size:clamp(40px,4.4vw,60px); line-height:1.1; color:#345b43; }
+.flex-results span { display:block; margin-top:8px; font-size:17px; line-height:1.55; }
+@media(max-width:991px) {
+ .flex-case .case-hero .case-facts { grid-template-columns:1fr 1fr; }
+ .flex-steps { gap:18px; }
+ .flex-story { grid-template-columns:minmax(0,1fr) 210px; gap:28px; }
+}
+@media(max-width:767px) {
+ .flex-steps { grid-template-columns:1fr; gap:36px; }
+ .flex-steps .flex-screen { max-width:260px; margin:0 auto; }
+ .flex-story { grid-template-columns:1fr; gap:26px; }
+ .flex-story figure { width:100%; max-width:260px; margin:0 auto; }
+ .flex-results { gap:18px; }
+ .flex-results span { font-size:15px; }
+}
+.flex-steps h3 { color:#242623; }
+.flex-compare ul { margin:0; }
+.flex-compare li { margin:0; padding:5px 0; }
+@media(max-width:767px) {
+ .flex-case .case-hero h1 br,.flex-case .case-content h2 br { display:inline; }
+}
+.flex-related { display:inline-block; color:#345b43; text-underline-offset:4px; }
+.flex-delivery { margin:32px 0 0; }
+.flex-delivery div { display:grid; grid-template-columns: minmax(155px, 25%) 1fr; gap:24px; border-top:1px solid #d6ded4; padding:24px 0; }
+.flex-delivery dt,.flex-evidence figcaption { font-weight:700; color:#345b43; font-size:17px; line-height:1.55; }
+.flex-delivery dd { margin:0; font-size:17px; line-height:1.7; }
+.flex-case .flex-evidence { margin:0 0 36px; padding:22px; background:#f1f5ee; border-radius:14px; }
+.flex-case .flex-evidence figcaption { margin:0 0 12px; text-align:left; }
+.flex-evidence p { margin:14px 0 0; font-size:15px; line-height:1.65; color:#555c54; }
+.flex-story+.flex-evidence:last-child { margin-bottom:0; }
+.flex-evidence img { border-radius:8px; display:block; max-width:100%; height:auto; margin:auto; }
+.flex-evidence blockquote { margin:0; padding:12px 20px; font-size:18px; line-height:1.65; border-left:3px solid #345b43; }
+@media(max-width:767px) {
+ .flex-delivery div { grid-template-columns:1fr; gap:8px; padding:18px 0; }
+ .flex-case .flex-evidence { padding:16px; }
+ .flex-results { grid-template-columns:1fr; }
+}
